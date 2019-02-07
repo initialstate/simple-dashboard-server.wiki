@@ -22,7 +22,7 @@ Navigate to:
 
 You should see something similar to the screenshot above in your web browser. Congratulations, you just built your very own web server. 
 
-_*note: This project is intended to provide you the ability to access your hosted webpage from inside your own network (e.g. at work, at home). If you want to open this webpage up to the entire world, that requires you make your device and its IP address accessible to the entire world. Tread carefully._
+_*note: This project is intended to provide you the ability to access your hosted webpage from inside your own network (e.g. at work, at home). If you want to open this webpage up to the entire world, that requires you make your device and its IP address accessible to the entire world. Use caution._
 
 Let's customize. 
 
