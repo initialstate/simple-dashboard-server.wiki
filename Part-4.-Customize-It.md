@@ -36,7 +36,7 @@ $ ls /home/pi/simple-dashboard-server/public
 dashboard.css  franklin.jpg  nashville.jpg
 ```
 
-You can upload your own image to your Pi (specifically, to this directory) and change this line of HTML code accordingly. To upload an image to your Pi remotely, you can use SCP (secure copy). Follow the instructions at [https://www.raspberrypi.org/documentation/remote-access/ssh/scp.md](https://www.raspberrypi.org/documentation/remote-access/ssh/scp.md). 
+You can upload your own image to your Pi (specifically, to the /home/pi/simple-dashboard-server/public directory) and change this line of HTML code accordingly. To upload an image to your Pi remotely, you can use SCP (secure copy). Follow the instructions at [https://www.raspberrypi.org/documentation/remote-access/ssh/scp.md](https://www.raspberrypi.org/documentation/remote-access/ssh/scp.md). 
 
 
 ## Fancy animated image
