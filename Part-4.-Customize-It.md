@@ -133,7 +133,7 @@ Add the following to the end of your CSS file at public/dashboard.css (leave the
 }/*End of Zoom out Keyframes */
 ```
 
-Restart your web server and notice the new image animation at the top. You can change the speed of the zoom by changing the four instances of `75s` to another time period. 
+Restart your web server and notice the new image animation at the top. You can change the speed of the zoom by changing the four instances of `75s` in the CSS file to whatever time you like. 
 
 
 ## Conclusion
