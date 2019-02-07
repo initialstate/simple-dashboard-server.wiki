@@ -1,9 +1,8 @@
 ![Dashboard in Embed](https://github.com/InitialState/simple-dashboard-server/wiki/img/dashboard_in_iframe.jpg)
 
 ## Start your Web Server
-On your Pi, set your Node.js web server port to 3000 and start the server:
+The Node.js server is going to use the `PORT` environment variable or default to port 3000 if none is set. Starting with the default port 3000 is simple:
 ``` bash
-$ PORT=3000 
 $ npm start
 ```
 
@@ -24,6 +23,6 @@ You should see something similar to the screenshot above in your web browser. Yo
 
 Congratulations, you just built your very own web server. Let's customize. 
 
-_*note: This project is intended to provide you the ability to access your hosted webpage from inside your own network (e.g. at work, at home). If you want to open this webpage up to the entire world, that requires you make your device and its IP address accessible to the entire world. Use caution._
+_*note: This project is intended to provide you the ability to access your hosted webpage from inside your own network (e.g. at work, at home). If you want to open this webpage up to the entire world, that requires you make your device and its IP address accessible to the entire world. Use _extreme_ caution._
 
 [<< Part 2: Initial State](Part-2.-Initial-State) - [Part 4: Customize It >>](Part-4.-Customize-It)
