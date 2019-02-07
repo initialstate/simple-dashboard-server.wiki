@@ -16,7 +16,7 @@ We already have a complete Node.js example in this repo to play with that uses t
 Clone the example Node.js project GitHub repo on your Pi:
 
 ``` bash
-$ git clone https://github.com/initialstate/simple-dashboard-server.git `
+$ git clone https://github.com/initialstate/simple-dashboard-server.git
 ```
 
 Install the example project:
