@@ -1,1 +1,27 @@
+![Dashboard in Embed](https://github.com/InitialState/simple-dashboard-server/wiki/img/dashboard_in_iframe.jpg)
+
+## Start your Web Server
+On your Pi, set your Node.js web server port to 3000 and start the server:
+``` bash
+$ PORT=3000 
+$ npm start
+```
+
+If you want to view the hosted webpage on your Pi (or whatever device you installed this project), navigate to:
+
+`localhost:3000/dashboard`
+
+If you want to view the hosted webpage on another device (like your laptop), first get the ip address of your Pi:
+``` bash
+$ hostname -I
+```
+
+Navigate to: 
+
+`<ip address>:3000/dashboard`
+
+You should see something similar to the screenshot above in your web browser. Congratulations, you just built your very own web server. 
+
+Let's customize. 
+
 [<< Part 2: Initial State](Part-2.-Initial-State) - [Part 4: Customize It >>](Part-4.-Customize-It)
