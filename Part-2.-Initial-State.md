@@ -13,7 +13,8 @@ We want to embed this dashboard into a custom webpage with other elements like a
 
 We already have a complete Node.js example in this repo to play with that uses this iframe embed. Let's play.
 
-Clone the example Node.js project GitHub repo on your Pi:
+## Clone the Node.js example repo
+Run the following to clone the example Node.js project GitHub repo onto your Pi:
 
 ``` bash
 $ git clone https://github.com/initialstate/simple-dashboard-server.git
