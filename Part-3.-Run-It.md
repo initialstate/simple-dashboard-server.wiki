@@ -20,9 +20,9 @@ Navigate to:
 
 `<ip address>:3000/dashboard`
 
-You should see something similar to the screenshot above in your web browser. Congratulations, you just built your very own web server. 
+You should see something similar to the screenshot above in your web browser. You can make your browser full-screen and hide the top toolbar by following the instructions [here](https://support.initialstate.com/hc/en-us/articles/360002819811-Full-Screen-Dashboard). 
 
-Let's customize. 
+Congratulations, you just built your very own web server. Let's customize. 
 
 _*note: This project is intended to provide you the ability to access your hosted webpage from inside your own network (e.g. at work, at home). If you want to open this webpage up to the entire world, that requires you make your device and its IP address accessible to the entire world. Use caution._
 
