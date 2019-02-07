@@ -26,26 +26,6 @@ $ cd simple-dashboard-server
 $ npm install 
 ```
 
-If you take a peek at the main HTML file in this example, you will see the following:
-
-``` html
-<html>
-	<head>
-		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=0">
-		<title>Weather Dashboard</title>
-		<link rel="stylesheet" type="text/css" href="dashboard.css" />
-	</head>
-	<body>
-		<img src="nashville.jpg">
-		<div class="is-embed">
-			<iframe src="https://iot.app.initialstate.com/embed/#/tiles/bkt_ebon1jp1i2kqc"></iframe>
-		</div>
-	</body>
-</html>
-```
-
-Notice our iframe embed code on line 10. You can very easily replace this iframe embed code with your own. 
-
 We are ready to run our Node.js web server and view our hosted web page.
 
 [<< Part 1: Node.js](Part-1.-Nodejs) - [Part 3: Run It >>](Part-3.-Run-It)
