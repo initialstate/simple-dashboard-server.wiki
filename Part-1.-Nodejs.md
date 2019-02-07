@@ -1,6 +1,6 @@
 ![Node.js + Raspberry Pi](https://github.com/InitialState/simple-dashboard-server/wiki/img/nodejs_pi.jpg)
 
-Raspberry Pi is a perfect little device to host our Node.js web server because it is small, inexpensive, powerful, and it runs Linux. 
+Raspberry Pi is a perfect little device to host our Node.js web server because it is small, inexpensive, powerful, and it runs Linux. If you have been looking for a really good use case for that Raspberry Pi you bought, this is definitely one.
 
 ## Node.js Installation
 
