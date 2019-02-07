@@ -7,11 +7,11 @@ $ PORT=3000
 $ npm start
 ```
 
-If you want to view the hosted webpage on your Pi (or whatever device you installed this project), navigate to:
+If you want to view the hosted webpage on your Pi's web browser (or whatever device you installed this project), navigate to:
 
 `localhost:3000/dashboard`
 
-If you want to view the hosted webpage on another device (like your laptop), first get the ip address of your Pi:
+If you want to view the hosted webpage on another device's web browser (like your laptop), first get the ip address of your Pi:
 ``` bash
 $ hostname -I
 ```
